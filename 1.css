@@ -1,0 +1,22 @@
+body{
+    margin: 0px auto;
+    text-align: center;
+}
+#div_one{
+    padding: 5px;
+    font-size: large;
+    
+    
+}
+
+button{
+    background-color: rgb(255, 255, 255);
+    color: blue;
+}
+table{
+    margin: 0px auto;
+}
+#d_btm:hover{
+    background-color:red; 
+    color: black;
+}
